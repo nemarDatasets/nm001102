@@ -1,0 +1,136 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Matthias Staib": {
+      "orcid": "0000-0001-9688-838X",
+      "affiliations": [
+        {
+          "name": "University of Zurich, Zurich, Switzerland"
+        }
+      ]
+    },
+    "Giuseppe Castegnetti": {
+      "orcid": "0000-0001-7961-9153",
+      "affiliations": [
+        {
+          "name": "University of Zurich, Zurich, Switzerland"
+        }
+      ]
+    },
+    "Nicolas Hofer": {},
+    "Philipp C. Paulus": {
+      "orcid": "0000-0001-8090-3266",
+      "affiliations": [
+        {
+          "name": "University of Zurich, Zurich, Switzerland"
+        }
+      ]
+    },
+    "Juliana Sporrer": {
+      "orcid": "0000-0002-9964-2876",
+      "affiliations": [
+        {
+          "name": "University College London, United Kingdom"
+        }
+      ]
+    },
+    "Athina Tzovara": {
+      "orcid": "0000-0002-7588-1418",
+      "affiliations": [
+        {
+          "name": "University of Zurich, Zurich, Switzerland"
+        }
+      ]
+    },
+    "Dominik R. Bach": {
+      "orcid": "0000-0003-3717-2036",
+      "affiliations": [
+        {
+          "name": "University of Zurich, Zurich, Switzerland"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.1039580",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1111/psyp.12637",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1111/psyp.12801",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1016/j.neuroimage.2017.11.009",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001102",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001102",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "PsPM-SC4B: SCR, ECG, EMG, PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US",
+  "license": "CC-BY-SA-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "722 MB (23 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "This dataset contains continuous 1000 Hz recordings of skin conductance response (SCR), electrocardiogram (ECG), electromyogram (EMG), pupil size response (PSR) and respiration from 21 healthy participants performing an auditory delay fear conditioning task. The task paired an auditory conditioned stimulus with an electrical unconditioned stimulus over 192 trials per subject. It is a BIDS conversion of the PsPM-SC4B Zenodo release and supports psychophysiological modelling of fear learning.",
+  "methods_description": "21 healthy participants completed an auditory delay fear conditioning task with an electrical unconditioned stimulus (192 trials per subject). EMG, ECG, SCR and respiration were recorded continuously at 1000 Hz. EMG and ECG were digitized post-amplification on a DATAQ A/D card and scaled for BDF storage, and SCR is expressed in microsiemens.",
+  "keywords": [
+    {
+      "term": "fear conditioning"
+    },
+    {
+      "term": "skin conductance response"
+    },
+    {
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "respiration"
+    },
+    {
+      "term": "pupil size response"
+    },
+    {
+      "term": "psychophysiology"
+    }
+  ],
+  "source_hash": "15a3245ed3364f341d765ea52873a100356d7bc56a6edafdd6e3a68cfb967784"
+}
