@@ -1,0 +1,26 @@
+{
+  "TaskName": "fearconditioning",
+  "Manufacturer": "Coulbourn Instruments / DATAQ Instruments",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 3203.476,
+  "RecordingType": "continuous",
+  "EMGReference": "Bipolar differential",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Startle eyeblink EMG + limb ECG (Coulbourn LabLinc V75-11) + palmar SCR + respiration belt.",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 1,
+  "MiscChannelCount": 2,
+  "TriggerChannelCount": 0,
+  "HardwareFilters": {
+    "Notch": {
+      "CutoffFrequency": 50
+    }
+  },
+  "TaskDescription": "Pavlovian discriminant delay fear conditioning task with auditory conditioned stimuli, electrical US (3.5 s SOA), and acoustic startle probes across 192 trials.",
+  "InstitutionName": "University of Zurich"
+}

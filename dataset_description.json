@@ -1,0 +1,39 @@
+{
+  "Name": "PsPM-SC4B: SCR, ECG, EMG, PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Matthias Staib",
+    "Giuseppe Castegnetti",
+    "Nicolas Hofer",
+    "Philipp C. Paulus",
+    "Juliana Sporrer",
+    "Athina Tzovara",
+    "Dominik R. Bach"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-SA-4.0",
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "All participants gave written informed consent. The experiment, including the form of taking consent, was conducted in accordance with the Declaration of Helsinki and was approved by the governmental ethics committee (KEK-ZH 2013-0258)."
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/1039580",
+    "https://doi.org/10.1111/psyp.12637",
+    "https://doi.org/10.1111/psyp.12801",
+    "https://doi.org/10.1016/j.neuroimage.2017.11.009"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/1039580",
+      "DOI": "10.5281/zenodo.1039580"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

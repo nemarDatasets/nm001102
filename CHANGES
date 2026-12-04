@@ -1,0 +1,2 @@
+1.0.1 2026-12-04
+  - Converted PsPM-SC4B (21 participants, 1000 Hz continuous EMG + ECG + SCR + respiration) into BIDS-EMG (CC-BY-SA-4.0, KEK-ZH 2013-0258 ethics verified).
