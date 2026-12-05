@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PsPM-SC4B: SCR, ECG, EMG, PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US",
-  "description": "This dataset contains continuous 1000 Hz skin conductance response (SCR), ECG, EMG, pupil size response (PSR) and respiration recordings from 21 healthy participants performing an auditory delay fear conditioning task with an electrical unconditioned stimulus. Each participant completed 192 trials, for roughly 17.5 hours of recordings in total. It is a BIDS conversion of the PsPM-SC4B Zenodo release.",
-  "methods_description": "Participants underwent an auditory delay fear conditioning paradigm (192 trials per subject) with an electrical unconditioned stimulus. EMG and ECG were digitized post-amplification on a DATAQ A/D card and scaled by 1e-3 for BDF storage. SCR is expressed in microsiemens. All signals were sampled at 1000 Hz.",
+  "description": "This dataset contains continuous 1000 Hz skin conductance (SCR), ECG, EMG, pupil size response (PSR) and respiration recordings from 21 healthy participants performing an auditory delay fear conditioning task. The task paired an auditory conditioned stimulus with an electrical unconditioned stimulus over 192 trials per subject. It is a BIDS conversion of the PsPM-SC4B Zenodo release, intended for psychophysiological modeling of fear learning.",
+  "methods_description": "EMG and ECG were digitized post-amplification on a DATAQ A/D card and scaled by 1e-3 to millivolt-range electrode voltage for BDF storage. SCR is in microsiemens. Recordings were continuous at 1000 Hz during a delay fear conditioning paradigm with auditory CS and electrical US (192 trials per subject).",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -59,29 +59,25 @@
   },
   "keywords": [
     {
-      "term": "Fear conditioning"
+      "term": "fear conditioning"
     },
     {
-      "term": "Skin conductance response"
+      "term": "skin conductance response"
     },
     {
-      "term": "Electrocardiography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+      "term": "ECG"
     },
     {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+      "term": "EMG"
     },
     {
-      "term": "Pupil size response"
+      "term": "respiration"
     },
     {
-      "term": "Respiration"
+      "term": "pupil size response"
     },
     {
-      "term": "Psychophysiology"
+      "term": "psychophysiology"
     }
   ],
   "related_identifiers": [
@@ -137,5 +133,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "61fab10b65cf0b6f4ba445f2645da5cdc341a0179ed2e63e8719036c17aed80f"
+  "source_hash": "f8308aece93ac8fb0c509463821e88d8e53b4161c3683013e64776123f1fba29"
 }
