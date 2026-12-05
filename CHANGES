@@ -1,2 +1,7 @@
+1.0.2 2026-12-05
+  - pinned the exact upstream Zenodo version 1.1.0 (10.5281/zenodo.5573810) in SourceDatasets, ReferencesAndLinks and README.
+  - README licence statement corrected to CC-BY-SA-4.0, the licence of the upstream record and of dataset_description.json.
+  - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-12-04
   - Converted PsPM-SC4B (21 participants, 1000 Hz continuous EMG + ECG + SCR + respiration) into BIDS-EMG (CC-BY-SA-4.0, KEK-ZH 2013-0258 ethics verified).

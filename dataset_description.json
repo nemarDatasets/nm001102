@@ -19,20 +19,21 @@
     }
   ],
   "License": "CC-BY-SA-4.0",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "EthicsApprovals": [
     "All participants gave written informed consent. The experiment, including the form of taking consent, was conducted in accordance with the Declaration of Helsinki and was approved by the governmental ethics committee (KEK-ZH 2013-0258)."
   ],
   "ReferencesAndLinks": [
-    "https://zenodo.org/records/1039580",
+    "https://zenodo.org/records/5573810",
     "https://doi.org/10.1111/psyp.12637",
     "https://doi.org/10.1111/psyp.12801",
-    "https://doi.org/10.1016/j.neuroimage.2017.11.009"
+    "https://doi.org/10.1016/j.neuroimage.2017.11.009",
+    "https://doi.org/10.5281/zenodo.1039580"
   ],
   "SourceDatasets": [
     {
-      "URL": "https://zenodo.org/records/1039580",
-      "DOI": "10.5281/zenodo.1039580"
+      "URL": "https://zenodo.org/records/5573810",
+      "DOI": "10.5281/zenodo.5573810"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
