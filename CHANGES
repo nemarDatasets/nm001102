@@ -1,3 +1,6 @@
+1.0.3 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.2 2026-12-05
   - pinned the exact upstream Zenodo version 1.1.0 (10.5281/zenodo.5573810) in SourceDatasets, ReferencesAndLinks and README.
   - README licence statement corrected to CC-BY-SA-4.0, the licence of the upstream record and of dataset_description.json.
