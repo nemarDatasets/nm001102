@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PsPM-SC4B: SCR, ECG, EMG, PSR and respiration measurements in a delay fear conditioning task with auditory CS and electrical US",
-  "description": "This dataset contains continuous 1000 Hz skin conductance (SCR), ECG, EMG, pupil size response (PSR) and respiration recordings from 21 healthy participants performing an auditory delay fear conditioning task. The task paired an auditory conditioned stimulus with an electrical unconditioned stimulus over 192 trials per subject. It is a BIDS conversion of the PsPM-SC4B Zenodo release, intended for psychophysiological modeling of fear learning.",
-  "methods_description": "EMG and ECG were digitized post-amplification on a DATAQ A/D card and scaled by 1e-3 to millivolt-range electrode voltage for BDF storage. SCR is in microsiemens. Recordings were continuous at 1000 Hz during a delay fear conditioning paradigm with auditory CS and electrical US (192 trials per subject).",
+  "description": "This dataset contains continuous 1000 Hz recordings of skin conductance response (SCR), electrocardiography (ECG), electromyography (EMG), pupil size response (PSR) and respiration from 21 healthy participants performing an auditory delay fear conditioning task. Each participant completed 192 trials, using an auditory conditioned stimulus and an electrical unconditioned stimulus. It is a BIDS conversion of the PsPM-SC4B Zenodo release and supports psychophysiological modelling of fear learning.",
+  "methods_description": "Participants performed an auditory delay fear conditioning task (192 trials per subject) with an electrical unconditioned stimulus. EMG and ECG were digitized post-amplification on a DATAQ A/D card at 1000 Hz and scaled by 1e-3 for BDF storage; SCR is recorded in microsiemens. Respiration was recorded concurrently.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -65,10 +65,14 @@
       "term": "skin conductance response"
     },
     {
-      "term": "ECG"
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
     },
     {
-      "term": "EMG"
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
       "term": "respiration"
@@ -133,5 +137,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f8308aece93ac8fb0c509463821e88d8e53b4161c3683013e64776123f1fba29"
+  "source_hash": "b0332933e3930e01dd927fc0f879d3fb623da6a88279a502c7c5c9790093e22c"
 }
